@@ -1,0 +1,5 @@
+When the Mountain Calls — The ASCII Roguelike
+An original desktop-browser ASCII roguelike for make.fun.
+Entry: main.ts (Node 22, standard library only) copies game/ and screenshots/
+to /output and writes /output/dossier.json with make.fun's game library.
+Game: game/index.html opens in desktop Chrome with no network.

@@ -1,0 +1,124 @@
+/* style.css — the look of When the Mountain Calls: cold stone, pine dark,
+   campfire amber. One job: make the ASCII map and its panel legible at a
+   glance, even shrunk to a thumbnail. */
+* { box-sizing: border-box; }
+body {
+  margin: 0;
+  background: #10141a;
+  color: #d8d3c3;
+  font-family: "Courier New", ui-monospace, Menlo, monospace;
+}
+header { padding: 12px 16px 6px; text-align: center; }
+h1 {
+  margin: 0;
+  font-size: 26px;
+  letter-spacing: 4px;
+  color: #f2c14e;
+}
+#subtitle { color: #9fb3c8; font-size: 13px; margin-top: 2px; }
+#seedline { color: #f2c14e; font-size: 13px; font-weight: bold; margin-top: 4px; }
+main {
+  display: flex;
+  gap: 12px;
+  justify-content: center;
+  align-items: flex-start;
+  padding: 6px 12px;
+}
+#stage { position: relative; }
+#map {
+  margin: 0;
+  font-size: 17px;
+  line-height: 1.05;
+  letter-spacing: 1px;
+  background: #0a0e13;
+  border: 2px solid #4a4033;
+  padding: 8px 10px;
+  color: #cfc9b8;
+  white-space: pre;
+}
+#panel {
+  width: 340px;
+  background: #171b21;
+  border: 2px solid #4a4033;
+  padding: 10px 12px;
+  font-size: 14px;
+  line-height: 1.35;
+}
+.prow { display: flex; gap: 8px; padding: 3px 0; border-bottom: 1px solid #262c35; }
+.pkey { color: #f2c14e; font-weight: bold; min-width: 92px; flex: none; }
+.pval { color: #e8e2d0; overflow-wrap: anywhere; }
+.banner {
+  margin-top: 10px;
+  padding: 8px;
+  background: #4a2b12;
+  color: #ffd9a0;
+  font-weight: bold;
+  border: 1px solid #f2c14e;
+}
+#log {
+  max-width: 1060px;
+  margin: 4px auto 0;
+  padding: 8px 14px;
+  background: #14181f;
+  border-top: 1px solid #2a2f38;
+  font-size: 14px;
+  line-height: 1.45;
+  min-height: 108px;
+}
+#log div:last-child { color: #ffd98a; }
+footer { max-width: 1060px; margin: 0 auto; padding: 8px 14px 16px; }
+.controls { color: #8fa3b5; font-size: 13px; }
+.credits {
+  margin-top: 6px;
+  color: #b9a86a;
+  font-size: 13px;
+  border-top: 1px solid #2a2f38;
+  padding-top: 6px;
+}
+#encounter {
+  position: absolute;
+  left: 50%;
+  top: 50%;
+  transform: translate(-50%, -50%);
+  width: 560px;
+  background: #1d1410;
+  border: 3px solid #f2c14e;
+  padding: 16px 18px;
+  font-size: 15px;
+  line-height: 1.5;
+  box-shadow: 0 0 40px #000;
+  z-index: 5;
+}
+.enc-title { color: #ff9d5c; font-size: 19px; font-weight: bold; }
+.enc-sub { color: #d8d3c3; margin: 4px 0 10px; }
+.enc-choice { padding: 4px 6px; cursor: pointer; }
+.enc-choice:hover { background: #3a2a18; }
+#ending {
+  position: absolute;
+  left: 50%;
+  top: 50%;
+  transform: translate(-50%, -50%);
+  width: 620px;
+  background: #101820;
+  border: 3px solid #f2c14e;
+  padding: 18px 20px;
+  font-size: 15px;
+  line-height: 1.6;
+  box-shadow: 0 0 40px #000;
+  z-index: 6;
+}
+.end-title { font-size: 22px; font-weight: bold; color: #f2c14e; letter-spacing: 2px; }
+.end-lose .end-title { color: #c96a5a; }
+.t-wall { color: #6b7280; }
+.t-trail { color: #b8a888; }
+.t-meadow { color: #7ba05b; }
+.t-pine { color: #3f7d44; }
+.t-river { color: #5aa9e6; font-weight: bold; }
+.t-rock { color: #8a8f98; font-weight: bold; }
+.t-snow { color: #dfe9f2; }
+.t-camp { color: #f2c14e; font-weight: bold; }
+.t-stone { color: #c9a86a; font-weight: bold; }
+.t-target { color: #ffd700; font-weight: bold; }
+.t-item { color: #7ee0c2; font-weight: bold; }
+.t-enemy { color: #ff6b5e; font-weight: bold; }
+.t-player { color: #ffe066; font-weight: bold; background: #3a2f10; }

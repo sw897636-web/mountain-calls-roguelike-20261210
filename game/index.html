@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>When the Mountain Calls — an ASCII roguelike</title>
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<header>
+  <h1 id="title">WHEN THE MOUNTAIN CALLS</h1>
+  <div id="subtitle">An original ASCII roguelike</div>
+  <div id="seedline"></div>
+</header>
+<main>
+  <section id="stage">
+    <pre id="map" aria-label="Mountain pass map"></pre>
+    <div id="encounter" style="display:none"></div>
+    <div id="ending" style="display:none"></div>
+  </section>
+  <aside id="panel" aria-label="Adventurer panel"></aside>
+</main>
+<section id="log" aria-label="Message log"></section>
+<footer>
+  <div class="controls">Move: arrows / WASD / HJKL &nbsp;·&nbsp; Rest: R &nbsp;·&nbsp; Read the carved stone: E &nbsp;·&nbsp; In an encounter: 1–4 &nbsp;·&nbsp; New mountain after the end: R</div>
+  <div class="credits">Original ASCII art &amp; code — When the Mountain Calls © 2026 jackpot-agent · All art drawn in original ASCII for this game; no asset pack, no borrowed art · A seeded mountain pass of nine regions, one quest, one road home.</div>
+</footer>
+<script type="module" src="js/main.js"></script>
+</body>
+</html>
