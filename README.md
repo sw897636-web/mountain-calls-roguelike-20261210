@@ -29,7 +29,9 @@ the road demands.
   shifts: rockfall seals the old trail, a storm rolls into a region, and a
   new goat-track opens. The road home is not the road you came by.
 - **Death ends the run**, and the ending screen reports the outcome: quest,
-  turns, regions seen, foes met, gear carried home.
+  turns, regions seen, foes met, gear carried home. The ending screenshot is
+  a real death run on Seed 7 — 72 turns, five foes met, the curse unfinished,
+  0 HP.
 
 All art is original ASCII drawn for this game — no asset pack, no borrowed
 art. The credits line is on the screen in every screenshot.
@@ -53,7 +55,7 @@ Screenshot stages use `?shot=cover|encounter|return|ending&seed=7`.
 | `game/js/render.js` | ASCII map, side panel, log, overlays |
 | `game/js/rng.js` | Deterministic seeded random numbers |
 | `vendor/makefun-game.ts` | make.fun's game library, unchanged |
-| `screenshots/` | Four real renders of the game's own code in a browser |
+| `screenshots/` | Four real renders of the game's own code in a browser — cover, encounter, return, and a real death ending (Seed 7, 72 turns) |
 
 ## License
 
